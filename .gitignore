@@ -1,0 +1,19 @@
+# Python cache files
+__pycache__/
+*.pyc
+
+# Local databases
+*.db
+*.sqlite3
+
+# Uploaded guest/owner homestay photos
+uploads/
+
+# Virtual Environments
+.venv/
+env/
+ENV/
+
+# System files
+.DS_Store
+Thumbs.db
